@@ -1,1 +1,1 @@
-Data product transparency
+Data product transparency enables transparency on the data products available in the company and integrating them with Data sharing transparency
