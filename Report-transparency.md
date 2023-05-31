@@ -13,4 +13,5 @@ Report meta data is divided into:
 Report is visible for everybody after publishing - before this only members can see it.
 Entire information can be feed also using API: 
 https://report.*baseurl*/swagger-ui.html
+
 ![image](https://github.com/mercedes-benz/DnA/assets/46560523/085f609a-347d-441a-bf8d-0f531840cdc3)
