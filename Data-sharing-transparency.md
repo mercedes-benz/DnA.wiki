@@ -18,10 +18,13 @@ After finalizing provider part, user has a possibility to, clicking on "Finalize
 
 Down part of tile of each data sharing contains arrows indicating if provider or consumer part of the flow is finalized (arrow becomes blue):
 * provider is still working: 
+
 ![image](https://github.com/mercedes-benz/DnA/assets/46560523/3e1f6a46-7858-49a0-bd67-33b23542094f)
 * provider has finished flow and sent to consumer: 
+
 ![image](https://github.com/mercedes-benz/DnA/assets/46560523/6365079e-9ccd-4e9e-a4f3-afc55b1fed22)
 * provider and consumer have finished flow and contract between them is finalized: 
+
 ![image](https://github.com/mercedes-benz/DnA/assets/46560523/c438aa70-8150-40b0-8c03-1a78e9a28549)
 
 
