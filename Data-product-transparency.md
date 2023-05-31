@@ -18,4 +18,5 @@ Potential consumer can then request to use this data product, when this is happe
 Data sharing contracts resulting from this data product are listed under data product definition:
 ![image](https://github.com/mercedes-benz/DnA/assets/46560523/345449bd-0b72-4b65-867e-e5d555aa55b1)
 
-Entire featureset can be used also over API: 
+Entire featureset can be used also over API: https://api.*baseurl*/swagger-ui.html
+![image](https://github.com/mercedes-benz/DnA/assets/46560523/ef76ea9b-28b4-465a-b10e-060f83afeed1)
