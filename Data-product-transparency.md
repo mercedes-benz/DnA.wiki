@@ -14,3 +14,8 @@ Data product owner can enter:
 
 After publishing data product it is visible for all users.
 Potential consumer can then request to use this data product, when this is happening, data that is entered here is used for Data sharing provider part of the process.
+
+Data sharing contracts resulting from this data product are listed under data product definition:
+![image](https://github.com/mercedes-benz/DnA/assets/46560523/345449bd-0b72-4b65-867e-e5d555aa55b1)
+
+Entire featureset can be used also over API: 
