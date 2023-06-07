@@ -11,3 +11,7 @@ Transparency feature enables you to capture project metadata which can be furthe
 5. Analytics (where and with which tools/platforms are you realizing it)
 6. Sharing (how can you share and collaborate with rest of organization)
 7. Digital Value (what is really digital value that you are planning to generate with this solution)
+
+![image](https://github.com/mercedes-benz/DnA/assets/46560523/d0d8befb-df4c-4494-9813-70f12e0455e6)
+
+![image](https://github.com/mercedes-benz/DnA/assets/46560523/f89772e0-18f3-44b7-8702-f0f774e999ee)
