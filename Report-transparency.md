@@ -1,5 +1,6 @@
 This feature can provide you transparency on reports and dashboards produced and consumed in the company.
-Users can create their transparency entries in self service manner:
+Users can create their transparency entries in self service manner:´
+
 ![image](https://github.com/mercedes-benz/DnA/assets/46560523/5c6bbf66-b7ef-448f-a6cd-ebd6eb9435fd)
 ![image](https://github.com/mercedes-benz/DnA/assets/46560523/92794c74-7446-4b80-8360-0014ce4cb576)
 
