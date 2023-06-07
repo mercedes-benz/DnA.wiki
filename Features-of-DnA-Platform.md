@@ -14,4 +14,7 @@ The idea of the DnA Platform originated from the common challenge every big comp
 | [MLOps Pipeline](https://github.com/mercedes-benz/DnA/wiki/MLOps-Pipeline) | A holistic Kubernetes native MLOps pipeline based on [Kubeflow](github.com/kubeflow) components and optimized for secure enterprise environments. For more info, you can read the [DnA - Kubeflow Pipelines](./docs/DnAKFPTutorial.md) & [DnA - Kserve](./docs/DnAKServeTutorial.md) tutorials. | March 2022 | 
 | [Code Spaces feature](https://github.com/mercedes-benz/DnA/wiki/Code-Spaces)    | Feature that provides Visual Studio Code for single developer or team (Collaboration) with code templates for different technologies in the web and enables you automatic deployments.  | March 2023  |
 | [Storage bucket feature](https://github.com/mercedes-benz/DnA/wiki/Storage-bucket)    | Feature that provides S3 compliant storage based on [MinIO](https://github.com/minio/minio) possibility for self service user.  | November 2022  |
+| [Data Sharing](https://github.com/mercedes-benz/DnA/wiki/Data-sharing)    | Feature that enables sharing of data in firewall friendly way using [Trino](https://github.com/trinodb/trino).  | March 2023  |
+
+
  
