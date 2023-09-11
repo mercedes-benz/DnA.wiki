@@ -16,3 +16,4 @@ In case user owns an Designer or Visual Designer Dataiku license he can create n
 
 ![image](https://github.com/mercedes-benz/DnA/assets/46560523/c2a81c49-5b66-4736-bb81-fef8ddb46936)
 
+![image](https://github.com/mercedes-benz/DnA/assets/46560523/a2fb0ab9-704e-44b4-a466-c4706d59807f)
