@@ -11,9 +11,14 @@ Each project can be either opened in separate tab or user can create Solution tr
 ![image](https://github.com/mercedes-benz/DnA/assets/46560523/13befe05-6db6-40c4-b590-0586ef76c29a)
 
 
-In case user owns an Designer or Visual Designer Dataiku license he can create new or edit existing Dataiku projects by clicking on three dots on the right of each listed project:
+In case user owns an Designer or Visual Designer Dataiku license he can edit existing Dataiku projects by clicking on three dots on the right of each listed project:
 :
 
 ![image](https://github.com/mercedes-benz/DnA/assets/46560523/c2a81c49-5b66-4736-bb81-fef8ddb46936)
+
+Creating new project on the other side is done clicking on the:
+
+![image](https://github.com/mercedes-benz/DnA/assets/46560523/c86919ee-0d25-428e-ae46-99be7aff9a9c)
+
 
 ![image](https://github.com/mercedes-benz/DnA/assets/46560523/a2fb0ab9-704e-44b4-a466-c4706d59807f)
