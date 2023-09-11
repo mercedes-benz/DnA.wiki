@@ -2,7 +2,7 @@ The idea of the DnA Platform originated from the common challenge every big comp
 
 | Feature Name  | Description  | Availability in Github  | 
 |---|---|---|
-| [DnA Portal Feature](./docs/DnAPortal.md)    | Wrapper feature that packages all features into one streamlined user experience.  | Since 24.12.2021  | 
+| [DnA Portal Feature](https://github.com/mercedes-benz/DnA/wiki/DnA-Portal)    | Wrapper feature that packages all features into one streamlined user experience.  | Since 24.12.2021  | 
 | [Solution Transparency feature](./docs/DnATransparency.md)    | Feature that enables you getting transparency on different initiatives around Data/ML/AI and collaboration between people working on similar activities.  | Since 24.12.2021  | 
 | [Report Transparency feature](https://github.com/mercedes-benz/DnA/wiki/Report-transparency)    | Feature that enables you creating transparency on reports and dashboards produced in organization.  | November 2022  | 
 | [Data sharing Transparency feature](https://github.com/mercedes-benz/DnA/wiki/Data-sharing-transparency)    | Feature that enables you creating transparency on which data is being used where in the company and for which purpose.  | February 2023  |
