@@ -5,6 +5,7 @@ After some seconds user environment is started:
 ![image](https://github.com/mercedes-benz/DnA/assets/46560523/aa343688-22b9-4cdd-8d1e-3a1231e2aa6d)
 
 User has a possibility to edit description of the Jupyter Lab environment or record this Jupyter Lab notebook as one of the solutions in Solution transparency:
+
 ![image](https://github.com/mercedes-benz/DnA/assets/46560523/1c242589-aa96-4425-9686-0e3b3f2758bb)
 
 Additionally to this Jupyter LAb environment can be:
