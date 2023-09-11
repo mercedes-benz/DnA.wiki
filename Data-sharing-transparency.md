@@ -1,6 +1,6 @@
 Data sharing transparency feature enables transparency on data being shared accross organization.
 In the data sharing process two sides are present:
-* dprovider - providing certain data product
+* provider - providing certain data product
 * consumer - consumer for provided data product
 
 In typical self service mode users can create provider part of data sharing information containing generic information about data being provided and restrictions for their usage:
