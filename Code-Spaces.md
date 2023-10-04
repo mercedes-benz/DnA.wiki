@@ -40,3 +40,5 @@ User has a simple possibility to define which branch of code should be taken to 
 Finally ruser can also either open Visual Studio Code in maximized mode or fully in new tab:
 
 ![image](https://github.com/mercedes-benz/DnA/assets/46560523/a1ca0850-1ac7-48ce-8243-5c1ed6ce0587)
+
+Current solution utilizes GitHub Enterprise Actions to create, deploy and start Code Spaces - we are planning to replace this with some open source solution that would run directly in DnA platform in the future.
