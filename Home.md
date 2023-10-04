@@ -15,7 +15,7 @@ The idea of the DnA Platform originated from the common challenge every big comp
 | [Code Spaces feature](https://github.com/mercedes-benz/DnA/wiki/Code-Spaces)    | Feature that provides [Visual Studio Code](https://github.com/coder/code-server) for single developer or team (Collaboration) with code templates for different technologies in the web and enables you automatic deployments.  | March 2023  |
 | [Storage bucket feature](https://github.com/mercedes-benz/DnA/wiki/Storage-bucket)    | Feature that provides S3 compliant storage based on [MinIO](https://github.com/minio/minio) possibility for self service user.  | November 2022  |
 | [Data Sharing](https://github.com/mercedes-benz/DnA/wiki/Data-sharing)    | Feature that enables sharing of data in firewall friendly way using [Trino](https://github.com/trinodb/trino).  | March 2023  |
-| [Web Analytics](https://github.com/mercedes-benz/DnA/wiki/Data-sharing)    | Feature that enables self service creation of [Matomo](https://github.com/matomo-org/matomo) Web Analytics tracking project for your solution.  | comming in October 2023  |
+| [Web Analytics](https://github.com/mercedes-benz/DnA/wiki/Web-Analytics)    | Feature that enables self service creation of [Matomo](https://github.com/matomo-org/matomo) Web Analytics tracking project for your solution.  | comming in October 2023  |
 
 
  
