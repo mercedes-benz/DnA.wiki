@@ -16,6 +16,6 @@ The idea of the DnA Platform originated from the common challenge every big comp
 | [Storage bucket feature](https://github.com/mercedes-benz/DnA/wiki/Storage-bucket)    | Feature that provides S3 compliant storage based on [MinIO](https://github.com/minio/minio) possibility for self service user.  | |
 | [Data Sharing](https://github.com/mercedes-benz/DnA/wiki/Data-sharing)    | Feature that enables sharing of data in firewall friendly way using [Trino](https://github.com/trinodb/trino).  |  |
 | [Web Analytics](https://github.com/mercedes-benz/DnA/wiki/Web-Analytics)    | Feature that enables self service creation of [Matomo](https://github.com/matomo-org/matomo) Web Analytics tracking project for your solution.  |  |
-| [Microsoft Fabric]()    | Feature that enables self service creation of Microsoft Fabric workspaces  |  |
+| [Microsoft Fabric](https://github.com/mercedes-benz/DnA/wiki/Microsoft-Fabric)    | Feature that enables self service creation of Microsoft Fabric workspaces  |  |
 
  
