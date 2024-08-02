@@ -29,3 +29,18 @@ Clicking on the "Create new Fabric workspace" user will be presented with entry 
 - Reference to Record of PRocessing activities for PII data
 
 Finally after user accepts Terms & Conditions he can initiate workspace creation
+
+Workspace creation will initiate followin activities:
+- Creation of Fabric workspace itself
+- Creation of Fabric Workspace identity in order to enable [Trusted Workspace Access](https://learn.microsoft.com/en-us/fabric/security/security-trusted-workspace-access)
+- Creation of Roles and respectives EntraID groups
+- Assigning EntraID groups to the workspace
+
+As roles creation is async process workspace will show "In Progress" status until full delivery.
+Following roles are created and assigned to the workspace reffering to standard  [Microsoft Fabric roles](https://learn.microsoft.com/en-us/fabric/get-started/roles-workspaces):
+- Admin
+- Member
+- Contributor
+- Viewer
+
+EntraID groups are created with following pattern: "FC_"+FabricWorkspaceID+"_"+Role. Reason for using ID in group name is fact that name of the Fabric Workspace can be changed.
