@@ -12,9 +12,20 @@ On the other side click on the link down left in the tile, user can check curren
 Clicking on the "Create new Fabric workspace" user will be presented with entry mask requesting following information:
 
 ![image](https://github.com/user-attachments/assets/bec00e27-d7b7-48b7-b51f-c5ba9ada860e)
+![image](https://github.com/user-attachments/assets/ff24b4d8-fae3-47fb-93ca-ee70ad5c6e30)
 
 - Type of project - Playground is automatically deleted after 2 months, PoC & Production will stay permanently there
 - Name of the workspace
 - Description of the workspace
 - Cost center and Internal order number which is relevant for potential crosscharging of Microsoft Fabric costs
+- Reference to Solution transparency projects documented in DnA Solution Transparency
+- Reference to Report transparency documented in DnA Report Transparency
+- Division for which this workspace is being used for
+- Sub Division this workspace is being used for
+- Department this workspace is used for
+- Data Classification of data that will be processed in this workspace
+- PII (Personal Identifyable Information) - information wether in workspace PII informations are being processed
+- Reference to Data classification system
+- Reference to Record of PRocessing activities for PII data
 
+Finally after user accepts Terms & Conditions he can initiate workspace creation
