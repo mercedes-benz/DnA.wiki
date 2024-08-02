@@ -43,4 +43,5 @@ Following roles are created and assigned to the workspace reffering to standard 
 - Contributor
 - Viewer
 
-EntraID groups are created with following pattern: "FC_"+FabricWorkspaceID+"_"+Role. Reason for using ID in group name is fact that name of the Fabric Workspace can be changed.
+EntraID groups are created with following pattern: "FC_"+FabricWorkspaceID+"_"+Role. 
+Reason for using ID in group name is fact that name of the Fabric Workspace can be changed.
