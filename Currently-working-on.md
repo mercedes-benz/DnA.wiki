@@ -9,8 +9,8 @@ PI 2024.3 (Q3 2024)
 * GenAI Security As-a-Service - enabling LLMGuard service as an API
 * further improving ChatGPT feature by enabling training on internal content
 * Codespaces
-* * Seperate Build & Deploy triggers for Codespaces
-* * Seperate Owned vs Collaborated Codespaces
+ * Seperate Build & Deploy triggers for Codespaces
+* Seperate Owned vs Collaborated Codespaces
 * * Enable efficient monitoring of deployed services
 * adding [Apache Iceberg](https://github.com/apache/iceberg)/[Delta](https://github.com/delta-io/delta) feature
 * adding possibility for a user to create relational databases/tables and utilize them over [Trino](https://github.com/trinodb/trino) SQL query engine (data will be stored in [MinIO](https://github.com/minio/minio) S3 bucket using [Apache Iceberg](https://github.com/apache/iceberg)/[Delta](https://github.com/delta-io/delta))
