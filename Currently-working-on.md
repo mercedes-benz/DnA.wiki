@@ -2,6 +2,19 @@ As you can imagine we are working constantly on improving and adding new feature
 
 Currently we are working on:
 
+
+
+PI 2024.3 (Q3 2024)
+* adding additional method for calculating business value of any Data&AI initiatives
+* GenAI Security As-a-Service - enabling LLMGuard service as an API
+* further improving ChatGPT feature by enabling training on internal content
+* Codespaces
+* * Seperate Build & Deploy triggers for Codespaces
+* * Seperate Owned vs Collaborated Codespaces
+* * Enable efficient monitoring of deployed services
+* adding [Apache Iceberg](https://github.com/apache/iceberg)/[Delta](https://github.com/delta-io/delta) feature
+* adding possibility for a user to create relational databases/tables and utilize them over [Trino](https://github.com/trinodb/trino) SQL query engine (data will be stored in [MinIO](https://github.com/minio/minio) S3 bucket using [Apache Iceberg](https://github.com/apache/iceberg)/[Delta](https://github.com/delta-io/delta))
+
 PI 2024.2 (Q2 2024)
 * First integration of Microsoft Fabric in DnA with Fabric Workspace creation
 * Exposing Data Lakehouse data through REST/OData & GraphQL endpoints
