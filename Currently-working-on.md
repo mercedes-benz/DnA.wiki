@@ -1,6 +1,21 @@
+
+
 As you can imagine we are working constantly on improving and adding new features.
 
 Currently we are working on:
+
+PI 2025.2
+* Self service provisioning of OLTP databases (starting with Postgres)
+* Enabling Self service CI/CD for Fabric Workspaces
+* Secret scanning, Static code analysis, Open source license check
+* Fabric Workspace CMK
+* Further CodeSpaces improvements
+
+
+Older PI's:
+
+PI 2025.1
+* Microsoft PowerPlatform integration
 
 PI 2024.4
 * Provide managed OLTP database instances that can be consumed in Codespaces and have mirroring to OneLake
@@ -8,7 +23,6 @@ PI 2024.4
 * Deletion concept for individual services
 * Integration of Microsoft Fabric with on premise world
 
-Older PI's:
 
 PI 2024.3 (Q3 2024)
 * adding additional method for calculating business value of any Data&AI initiatives
