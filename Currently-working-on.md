@@ -9,13 +9,15 @@ PI 2025.2
 * Enabling Self service CI/CD for Fabric Workspaces
 * Secret scanning, Static code analysis, Open source license check
 * Fabric Workspace CMK
-* Further CodeSpaces improvements
+* CodeSpaces improvements
+* Adding Fabric Best Practice Analyzer for Semantic Model, Lakehouse and Wharehouse
 
 
 Older PI's:
 
 PI 2025.1
 * Microsoft PowerPlatform integration
+* API for cost center validation and mail send
 
 PI 2024.4
 * Provide managed OLTP database instances that can be consumed in Codespaces and have mirroring to OneLake
